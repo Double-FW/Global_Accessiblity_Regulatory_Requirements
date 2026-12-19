@@ -12,6 +12,10 @@ legal_verification_scope: "limited EU authority cross-check only; not a comprehe
 
 # Global Accessibility Regulatory Requirements
 
+## Current design reference — 19 December 2026
+
+For present-day design coordination, review [Design Thinking: synchronistic operating cycle](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/alignment-and-routing/synchronistic-operating-cycle.md). Design Thinking is draft for review, not production approved. The historical source bodies, original references and pinned source hashes below are unchanged; use this note for current routing rather than treating old links as current guidance. This change does not establish compliance or observed outcomes.
+
 ## Reference scope
 
 Jurisdiction-aware routing of digital accessibility duties, technical baselines, functional outcomes, governance and reporting. The overview describes 16 legal/governmental frameworks; the delivery mapping proposes how Double FW knowledge can support their implementation. ACR/VPAT is a reporting adapter, not a seventeenth Act.
