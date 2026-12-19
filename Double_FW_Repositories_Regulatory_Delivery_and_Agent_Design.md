@@ -503,7 +503,7 @@ The IDs below are stable within this specification. Every relationship is explic
 
 ### R27
 
-**[Synchronistic-Design-Formal-Operating-Model](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model)** — Orchestration and synchronisation
+**[Design Thinking: synchronistic operating cycle (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/alignment-and-routing/synchronistic-operating-cycle.md)** — Orchestration and synchronisation
 
 **Reviewed entry:** [Synchronistic_Design_Formal_Operating_Model_v0.1.md](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/b682e75dbe9dc5d712778122cb514e616a45355d/Synchronistic_Design_Formal_Operating_Model_v0.1.md); [README](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/b682e75dbe9dc5d712778122cb514e616a45355d/README.md). Snapshot: b682e75dbe9dc5d712778122cb514e616a45355d.
 
